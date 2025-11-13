@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhay Pratap Singh | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Abhay</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+<section class="hero" id="home">
+  <div class="hero-container">
+    
+    <!-- Profile Image -->
+    <div class="hero-image">
+      <img src="me.jpeg" alt="Abhay Pratap Singh" />
+    </div>
+
+    <!-- Intro Text -->
+    <div class="hero-text">
+      <h1>Abhay Pratap Singh</h1>
+      <h2>Full Stack Developer</h2>
+      <p>
+        I’m a passionate developer skilled in the <strong>MERN Stack</strong> and <strong>C++</strong>. 
+        I love building scalable, responsive web applications and learning modern technologies 
+        that make digital experiences smoother and smarter.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I’m <strong>Abhay Pratap Singh</strong>, a passionate <strong>Full Stack Developer</strong> pursuing 
+    a Bachelor of Technology in <strong>Computer Science and Engineering</strong> at 
+    <strong>MNNIT Allahabad</strong>.
+  </p>
+  <p>
+    I specialize in building scalable and user-friendly web applications using the 
+    <strong>MERN stack (MongoDB, Express.js, React.js, Node.js)</strong>. My interests lie in 
+    crafting efficient back-end systems, designing clean and responsive front-end interfaces, 
+    and solving real-world problems through technology.
+  </p>
+  <p>
+    I’ve developed projects like <strong>BlissCart-Bazaar</strong>, an e-commerce platform, and 
+    <strong>ChitChat</strong>, a real-time chat app — both focused on enhancing user experience and 
+    performance. Alongside development, I’m also passionate about <strong>Data Structures and Algorithms</strong>, 
+    problem-solving, and continuous learning.
+  </p>
+  <p>
+    My goal is to contribute to impactful projects, collaborate with talented teams, and grow 
+    into a skilled software engineer capable of delivering robust, scalable solutions.
+  </p>
+</section>
+
+
+
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        
+       <h3>🛍️ BlissCart-Bazaar</h3>
+      <p><strong>March 2025 – May 2025</strong></p>
+      <p>Developed a full-featured e-commerce web app with secure role-based authentication for admins and buyers.</p>
+      <p>Added smart filters, search, and real-time cart updates for a smooth shopping experience.</p>
+      <p><strong>Tech:</strong> MERN Stack, JWT, Bcrypt, Braintree</p>
+      <a href="https://github.com/abhay6393pratap/BlissCart-Bazaar" target="_blank" class="btn">🔗 View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>💬 ChitChat</h3>
+      <p><strong>June 2025 – July 2025</strong></p>
+      <p>Built a real-time chat app with Socket.IO supporting instant messaging and typing indicators.</p>
+      <p>Implemented user authentication, chat history, and online/offline status updates.</p>
+      <p><strong>Tech:</strong> MERN Stack, Socket.IO, JWT</p>
+      <a href="https://github.com/abhay6393pratap/chitchat" target="_blank" class="btn">🔗 View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p style="text-align: center; color: #8892b0;">
+    Have a question, collaboration idea, or opportunity? I’d love to connect!
+  </p>
+  
+  <p style="text-align: center; margin-top: 10px; line-height: 1.8;">
+    📧 Email: 
+    <a href="mailto:abhaypratap207010@gmail.com" style="color: #64ffda; text-decoration: none;">
+      abhaypratap207010@gmail.com
+    </a>
+    <br />
+    💼 LinkedIn: 
+    <a href="https://www.linkedin.com/in/abhay-pratap-46a547266/" target="_blank" style="color: #64ffda; text-decoration: none;">
+      Connect with me on LinkedIn
+    </a>
+  </p>
+</section>
+
+
+
+
+<footer>
+  <p>Thanks for visiting my portfolio</p>  
+  <p>© 2025 Abhay Pratap Singh | All Rights Reserved</p>
+</footer>
+
+
+  <script>
+    // Simple scroll animation
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href').substring(1);
+        document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
